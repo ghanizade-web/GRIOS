@@ -78,3 +78,10 @@ The scanner persists `WATCH_ONLY` candidates and 1/7/30/90/365-day evaluations i
 `daily_narrative_report.py` is the editorial layer. It publishes a concise symbol-and-direction radar plus separate market-specific news sections for FX, commodities/energy, US equities, crypto and bonds/rates. News coverage includes relevant political, economic, monetary, geopolitical, regulatory and company catalysts, attributed and linked to their sources. The Telegram signal list intentionally shows only each symbol and directional bias; it does not include per-symbol entry, invalidation, stop, target or timeframe cards. If evidence is missing or contradictory, the report says so rather than inventing a cause or signal.
 
 The report is evidence-led but deterministic: it uses curated news headlines/RSS summaries and rule-based Persian analysis, not full-text review of every linked article or a generative language model. News publishers' full articles remain linked as sources for readers. SEC 13F holdings are shown only after a verified snapshot is available; 13F remains a delayed and partial disclosure, not real-time institutional flow.
+
+
+## Research governance
+
+The official research-governance charter for GRIOS is [GRIOS_BRAIN_TRUST_CHARTER_v1.0.md](GRIOS_BRAIN_TRUST_CHARTER_v1.0.md). It defines the Aggressive / Contrarian research philosophy, eight specialist responsibilities, hybrid multi-model operating protocol, evidence and Red Team controls, investment-shortlist standards, and reporting cadence.
+
+The charter does not supersede the canonical daily publication contract, signal-scoring methodology, data-validation protocol, or megatrend discovery specification. See the source-of-truth hierarchy in the charter and the repository-level instructions in [AGENTS.md](AGENTS.md).
