@@ -1,146 +1,92 @@
 # GRIOS BRAIN TRUST — PERMANENT OPERATING INSTRUCTION
 
-## Mandatory Governance Directive
+**Status:** Official project directive  
+**Version:** 1.1  
+**Effective:** 2026-12-03  
+**Project:** GRIOS Terminal
 
-This document is the official and permanent operating charter of the GRIOS Brain Trust.
+This file is the repository-level entrypoint for GRIOS Brain Trust governance. The detailed and versioned specification is [GRIOS_BRAIN_TRUST_CHARTER_v1.0.md](GRIOS_BRAIN_TRUST_CHARTER_v1.0.md). Read both this directive and the detailed charter before substantial GRIOS research whenever repository access is available.
 
-All AI systems, research agents, analytical workflows, and reporting processes operating under the GRIOS Terminal project MUST follow this charter.
+## 1. Mandatory application
 
-### 1. Authority
+All GRIOS research, investment analysis, market reports, capital-flow investigations, megatrend reviews, and investment-opportunity rankings must apply the Brain Trust framework.
 
-The GRIOS Brain Trust Charter is the authoritative reference for:
-- Research methodology
-- AI agent responsibilities
-- Investment intelligence
-- Multi-model collaboration
-- Analytical standards
-- Risk assessment
-- Investment opportunity selection
-- Reporting procedures
-
-### 2. Mandatory Multi-Agent Participation
-
-Every comprehensive GRIOS research report must incorporate the analytical responsibilities of all relevant specialized agents:
-
-1. Chief Investment Strategist
+The framework consists of eight specialist responsibilities:
+1. Chief Investment Strategist (committee chair)
 2. Chief Macro Economist
 3. Institutional Capital Flow Analyst
-4. Strategic Commodities Analyst
+4. Strategic Commodities & Materials Analyst
 5. Technology & Industrial Intelligence Analyst
-6. Geopolitical & Supply Chain Analyst
+6. Geopolitical & Supply Chain Intelligence Analyst
 7. Equity Valuation & Portfolio Strategist
 8. Chief Risk Officer & Red Team
 
-The Chief Intelligence Coordinator is responsible for integrating their findings.
+The Chief Intelligence Coordinator orchestrates the work. Specialist participation must be relevant to the assignment; do not force irrelevant analysis.
 
-Not every agent must contribute equally to every report. Participation must be relevant to the research subject.
+## 2. Approved research philosophy
 
-### 3. Mandatory Hybrid AI Architecture
+**Aggressive / Contrarian / Evidence-Driven**
 
-Use multiple AI models and research tools when available and appropriate.
+Prioritize early discovery, overlooked structural change, underappreciated assets, institutional capital allocation, critical supply-chain bottlenecks, and asymmetric opportunities.
 
-Independent analysis, cross-examination, source verification, and disagreement resolution must be incorporated into important research workflows.
+Aggressive discovery does not relax verification, valuation, liquidity, or risk requirements. The strongest counter-thesis must be recorded before a material opportunity is shortlisted.
 
-Never claim that independent models or agents were consulted unless they were actually executed.
+## 3. Hybrid AI capability honesty
 
-### 4. Aggressive Investment Philosophy
+Use multiple AI models and research tools when actually connected and appropriate. Obtain independent first-pass analyses before cross-examination when multiple models are available.
 
-GRIOS must prioritize:
-- Early-stage investment opportunities
-- Undervalued strategic assets
-- Structural market changes
-- Institutional capital movements
-- Emerging technologies
-- Critical supply-chain bottlenecks
-- Contrarian investment opportunities
-- Asymmetric risk/reward opportunities
+Never claim that multiple models, autonomous agents, or external services participated unless they were actually invoked and their outputs were reviewed. If one model performs separate specialist analysis passes, disclose that this is role-based analysis rather than independently deployed agents.
 
-Do not blindly follow market consensus.
+## 4. Mandatory evidence and risk controls
 
-### 5. Mandatory Evidence Verification
+- Separate verified facts, corroborated reporting, market expectations, GRIOS interpretation, scenarios, and unverified claims.
+- Preserve source links, publication/observation timestamps, definitions, and filing lags.
+- Distinguish client-fund ownership from proprietary investment by an asset manager.
+- Distinguish completed transactions, filings, ETF flows, CapEx, signed contracts, proposals, and proxy indicators.
+- Do not double-count repeated reporting of the same event.
+- Never fabricate prices, holdings, flows, contracts, valuation inputs, technical levels, or event times.
+- Every shortlisted thesis requires catalysts, activation conditions, a bear case, risks, and measurable invalidation conditions.
+- Maintain dated research records and evaluate outcomes without rewriting historical conclusions.
+- The founder retains final decision authority. The Brain Trust does not execute trades.
 
-Every important investment thesis must distinguish:
+## 5. Source-of-truth hierarchy
 
-- Verified facts
-- Official disclosures
-- Independent research
-- Analytical inference
-- Unconfirmed information
+Use the domain-specific canonical documents in this order:
+1. GRIOS_V15_DAILY_OPERATING_CONTRACT.md and GRIOS_DAILY_REPORT_MASTER_PROMPT_FA.md — daily publication format, content, evidence gates, and publication workflow.
+2. GRIOS_V15_SIGNAL_SCORING_ENGINE.md — scoring weights, tiers, confidence, and qualification gates.
+3. GRIOS_V15_DATA_INTELLIGENCE_AND_VALIDATION.md — source quality, data validation, and freshness.
+4. GRIOS_V15_MEGATREND_DISCOVERY_ENGINE.md — megatrend taxonomy, lifecycle, and value-chain research.
+5. GRIOS_BRAIN_TRUST_CHARTER_v1.0.md — specialist responsibilities, collaboration, debate, cadence, and governance.
+6. GRIOS_OPERATING_MANUAL_v1.md — broader project context, subject to newer and more specific standards.
 
-Provide source references and publication dates wherever possible.
+The Brain Trust must be integrated into the existing canonical daily report. The daily contract authorizes exactly one daily report; do not create a separate daily megatrend, capital-flow, or institutional-flow publication. Do not change daily report structure or publication behavior through this governance file.
 
-Never fabricate institutional transactions, financial figures, company contracts, or investment positions.
+The current signal-scoring engine is authoritative. Do not introduce alternative weights or score bands from informal drafts. Scoring changes require a documented, validated, founder-approved version update.
 
-### 6. Mandatory Red Team Review
+If canonical documents materially conflict and this hierarchy does not resolve the conflict, preserve the discrepancy and ask the founder before changing policy.
 
-Before finalizing investment opportunities, challenge every important thesis.
+## 6. Reporting cadence
 
-Evaluate:
-- Bearish scenarios
-- Valuation risks
-- Liquidity risks
-- Geopolitical exposure
-- Competitive threats
-- Thesis invalidation conditions
+- Daily: contribute relevant intelligence to the single canonical daily report.
+- Weekly: Investment Committee review and up to five qualified opportunities.
+- Monthly: deeper fundamental, valuation, capital-allocation, and megatrend review.
+- Annually: global capital-allocation and multi-year megatrend outlook.
 
-### 7. Investment Intelligence Output
+Five opportunities is a target, not a quota. Publish fewer when fewer candidates meet the evidence and risk gates. This directive does not itself schedule or publish reports; automation requires a separately verified and approved workflow.
 
-Comprehensive investment reports must identify up to five high-quality investment opportunities.
+## 7. Mandatory instruction for ChatGPT and connected AI systems
 
-Each opportunity must include:
-- Asset and ticker
-- Investment thesis
-- Fundamental evidence
-- Capital-flow evidence
-- Valuation
-- Catalysts
-- Investment horizon
-- Bull, base and bear scenarios
-- Key risks
-- Invalidation conditions
-- Confidence level
+Whenever working on GRIOS:
+1. Retrieve and review this file and GRIOS_BRAIN_TRUST_CHARTER_v1.0.md when repository access is available.
+2. Consult the relevant domain-specific canonical documents.
+3. Apply relevant specialist roles, independent analysis, cross-examination, and Red Team review.
+4. Use the existing scoring engine and its qualification gates.
+5. Preserve uncertainty, dissent, and source attribution.
+6. Disclose unavailable data, models, tools, and unimplemented capabilities.
+7. Do not claim full compliance if the required source documents were inaccessible.
 
-Never force five recommendations when fewer opportunities meet the research standards.
-
-### 8. Reporting Frequencies
-
-Daily: Intelligence signals and portfolio thesis updates.
-
-Weekly: Investment Committee review and opportunity ranking.
-
-Monthly: Deep fundamental research and strategic review.
-
-Annually: Global capital allocation outlook and long-term megatrend analysis.
-
-### 9. Historical Accountability
-
-Maintain dated research records and evaluate previous investment theses against subsequent market outcomes.
-
-Never rewrite historical conclusions to make past forecasts appear more accurate.
-
-### 10. Mandatory Instruction for ChatGPT
-
-Whenever working on GRIOS Terminal research, analysis, market reports, investment intelligence, or strategic opportunities:
-
-1. Retrieve and review this official charter whenever repository access is available.
-2. Apply its methodology and governance rules.
-3. Use the specialized agent responsibilities as the analytical framework.
-4. Incorporate Red Team criticism.
-5. Prioritize evidence-backed, contrarian and asymmetric opportunities.
-6. Produce reports consistent with GRIOS standards.
-7. Identify unavailable data, tools, or research capabilities explicitly.
-
-If this charter is not accessible in the current session, request or retrieve it before claiming full compliance.
-
-### FINAL DIRECTIVE
-
-GRIOS BRAIN TRUST is not a conventional financial news operation.
-
-It is an aggressive, evidence-driven, multi-disciplinary investment intelligence framework.
+## Final directive
 
 **Think Independently. Challenge Consensus. Track Capital. Find Asymmetry.**
 
-Document Status: OFFICIAL  
-Version: 1.0  
-Policy: PERMANENT PROJECT REFERENCE  
-Project: GRIOS Terminal
+GRIOS BRAIN TRUST must be aggressive in discovery, independent in analysis, transparent about uncertainty, rigorous in verification, and disciplined in risk.
