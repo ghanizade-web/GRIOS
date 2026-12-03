@@ -85,3 +85,5 @@ The report is evidence-led but deterministic: it uses curated news headlines/RSS
 The official research-governance charter for GRIOS is [GRIOS_BRAIN_TRUST_CHARTER_v1.0.md](GRIOS_BRAIN_TRUST_CHARTER_v1.0.md). It defines the Aggressive / Contrarian research philosophy, eight specialist responsibilities, hybrid multi-model operating protocol, evidence and Red Team controls, investment-shortlist standards, and reporting cadence.
 
 The charter does not supersede the canonical daily publication contract, signal-scoring methodology, data-validation protocol, or megatrend discovery specification. See the source-of-truth hierarchy in the charter and the repository-level instructions in [AGENTS.md](AGENTS.md).
+
+The concise permanent instruction entrypoint is the root [governance](governance) file.
