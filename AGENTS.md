@@ -11,7 +11,7 @@ This directory is a local mirror of the ChatGPT project “GRIOS Terminal”.
 
 For any GRIOS investment research, market analysis, capital-flow investigation, megatrend review, opportunity ranking, or report:
 
-1. Read GRIOS_BRAIN_TRUST_CHARTER_v1.0.md before beginning when repository access is available.
+1. Read the root governance directive (governance) and GRIOS_BRAIN_TRUST_CHARTER_v1.0.md before beginning when repository access is available.
 2. Apply the eight specialist responsibilities, cross-examination workflow, evidence labels, Red Team review, and capability-disclosure rules defined there.
 3. Consult the domain-specific canonical documents named in the charter's source-of-truth hierarchy. In particular:
    - GRIOS_V15_DAILY_OPERATING_CONTRACT.md and GRIOS_DAILY_REPORT_MASTER_PROMPT_FA.md govern the single daily publication.
