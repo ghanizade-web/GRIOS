@@ -87,3 +87,8 @@ The official research-governance charter for GRIOS is [GRIOS_BRAIN_TRUST_CHARTER
 The charter does not supersede the canonical daily publication contract, signal-scoring methodology, data-validation protocol, or megatrend discovery specification. See the source-of-truth hierarchy in the charter and the repository-level instructions in [AGENTS.md](AGENTS.md).
 
 The concise permanent instruction entrypoint is the root [governance](governance) file.
+
+
+## OpenMarket research bridge
+
+See [OpenMarket research integration](docs/OPENMARKET_RESEARCH.md) for optional evidence imports, freshness checks and limitations.
