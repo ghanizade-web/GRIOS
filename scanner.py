@@ -2157,6 +2157,18 @@ def main() -> int:
         universe_summary=universe_summary,
         performance=performance,
     )
+    openmarket_audit = None
+    openmarket_path = os.getenv("GRIOS_OPENMARKET_EVIDENCE_PATH", "").strip()
+    if openmarket_path:
+        from openmarket_research import read_evidence, render_evidence
+
+        try:
+            openmarket_audit = read_evidence(openmarket_path)
+            report += "\n\n📊 زمینه بازار OpenMarket\n" + render_evidence(openmarket_audit)
+        except (OSError, ValueError, TypeError) as exc:
+            report += "\n\n⚠️ داده OpenMarket در دسترس یا معتبر نیست."
+            print(f"OpenMarket export unavailable: {type(exc).__name__}")
+
     coverage_labels = {
         "COVERED": "پوشش کامل فیدهای درخواستی",
         "DEGRADED": "پوشش ناقص",
@@ -2170,6 +2182,11 @@ def main() -> int:
 
     output_dir = Path(args.out)
     output_dir.mkdir(parents=True, exist_ok=True)
+
+    if openmarket_audit is not None:
+        (output_dir / "openmarket-evidence-latest.json").write_text(
+            json.dumps(openmarket_audit, ensure_ascii=False, indent=2), encoding="utf-8"
+        )
 
     stamp = now_utc().strftime("%Y%m%dT%H%M%SZ")
 
