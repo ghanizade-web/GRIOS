@@ -1,0 +1,31 @@
+name: Kafyab screen
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "30 4 * * *"
+  push:
+    paths: [".github/workflows/kafyab.yml"]
+
+permissions:
+  contents: read
+
+jobs:
+  screen:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: unzip -o kafyab-v1.zip 'kafyab/*'
+      - run: pip install -r kafyab/requirements.txt
+      - run: python -m kafyab.run
+        env:
+          SEC_USER_AGENT: ${{ vars.SEC_USER_AGENT }}
+      - run: cat kafyab_out/report.md >> "$GITHUB_STEP_SUMMARY"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: kafyab-report
+          path: kafyab_out/
