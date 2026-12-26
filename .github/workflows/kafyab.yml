@@ -20,12 +20,15 @@ jobs:
         with:
           python-version: "3.11"
       - run: unzip -o kafyab-v1.zip 'kafyab/*'
+
+            - run: sed -i 's/since_low >= quiet}/since_low >= quiet and close <= low * 1.35}/' kafyab/screen.py
+      - run: grep -q 'low \* 1.35' kafyab/screen.py
+        
       - run: pip install -r kafyab/requirements.txt
       - run: python -m kafyab.run
         env:
           SEC_USER_AGENT: ${{ vars.SEC_USER_AGENT }}
-      - run: cat kafyab_out/report.md >> "$GITHUB_STEP_SUMMARY"
-      - uses: actions/upload-artifact@v4
+      - run: (echo '<div dir="rtl">'; echo; cat kafyab_out/report.md; echo; echo '</div>') >> "$GITHUB_STEP_SUMMARY"      - uses: actions/upload-artifact@v4
         with:
           name: kafyab-report
           path: kafyab_out/
