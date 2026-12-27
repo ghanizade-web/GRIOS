@@ -3,12 +3,12 @@ name: Kafyab screen
 on:
   workflow_dispatch:
   schedule:
-    - cron: "30 4 * * *"
+    - cron: "30 3 * * *"
   push:
-    paths: [".github/workflows/kafyab.yml"]
+    paths: [".github/workflows/kafyab.yml", "kafyab-v2.zip"]
 
 permissions:
-  contents: read
+  contents: write
 
 jobs:
   screen:
@@ -19,9 +19,7 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.11"
-      - run: unzip -o kafyab-v1.zip 'kafyab/*'
-      - run: sed -i 's/since_low >= quiet}/since_low >= quiet and close <= low * 1.35}/' kafyab/screen.py
-      - run: grep -q 'low \* 1.35' kafyab/screen.py
+      - run: unzip -o kafyab-v2.zip 'kafyab/*'
       - run: pip install -r kafyab/requirements.txt
       - run: python -m kafyab.run
         env:
@@ -31,3 +29,16 @@ jobs:
         with:
           name: kafyab-report
           path: kafyab_out/
+      - name: Save the latest report in the repository
+        run: |
+          mkdir -p reports/kafyab
+          cp kafyab_out/report.md reports/kafyab/latest.md
+          git config user.name "kafyab-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add reports/kafyab/latest.md
+          git diff --cached --quiet || (git commit -m "Kafyab daily report" && git pull --rebase && git push)
+      - run: python -m kafyab.notify
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
