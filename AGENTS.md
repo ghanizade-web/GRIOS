@@ -24,5 +24,15 @@ For any GRIOS investment research, market analysis, capital-flow investigation, 
 7. Treat the founder as final decision authority. The Brain Trust provides research and conditional conclusions; it does not execute trades.
 8. If the canonical documents materially conflict and the hierarchy does not resolve the conflict, surface the conflict and ask the founder before changing policy.
 
-These research instructions do not override the repository's software/security rules or the read-only restriction on files under sources/.
+## Mandatory Persian causal-chain presentation
 
+All reports, research notes, GitHub-generated report artifacts, and cross-asset analyses must explain causal transmission chains entirely in professional Persian. Do not leave arrow-separated causal chains in English. Translate every stage of the chain, preserving the sequence and causal meaning; retain established English technical terms in parentheses only when they improve precision.
+
+Preferred format:
+«تمدید آتش‌بس تجاری ← کاهش عدم‌قطعیت تعرفه‌ای ← حمایت از سهام شرکت‌های بزرگ فناوری ← بهبود شاخص‌های سهام»
+
+«ریسک سیاست‌های محدودکننده صادرات تراشه ← افزایش عدم‌قطعیت زنجیره تأمین ← افزایش نوسان سهام نیمه‌رساناها»
+
+For each material event, express the full path from رویداد و محرک، through سازوکار انتقال اثر، صنعت یا زنجیره تأمین، دارایی در معرض، تا پیامد احتمالی بازار. Clearly distinguish observed facts from interpretation and conditional scenarios. This is a presentation standard, not permission to assert an unverified causal relationship.
+
+These research instructions do not override the repository's software/security rules or the read-only restriction on files under sources/.
