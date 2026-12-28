@@ -5,10 +5,13 @@ on:
   schedule:
     - cron: "30 3 * * *"
   push:
-    paths: [".github/workflows/kafyab.yml", "kafyab-v2.zip"]
+    paths: [".github/workflows/kafyab.yml", "kafyab-v3.zip"]
 
 permissions:
   contents: write
+
+concurrency:
+  group: kafyab
 
 jobs:
   screen:
@@ -19,7 +22,7 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.11"
-      - run: unzip -o kafyab-v2.zip 'kafyab/*'
+      - run: unzip -o kafyab-v3.zip 'kafyab/*'
       - run: pip install -r kafyab/requirements.txt
       - run: python -m kafyab.run
         env:
@@ -29,16 +32,19 @@ jobs:
         with:
           name: kafyab-report
           path: kafyab_out/
+      - run: python -m kafyab.publish
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          TELEGRAM_CHANNEL: "@drghanizade"
+          PUBLISH: ${{ github.event_name != 'push' }}
       - name: Save the latest report in the repository
+        if: always()
         run: |
+          [ -f kafyab_out/report.md ] || exit 0
           mkdir -p reports/kafyab
           cp kafyab_out/report.md reports/kafyab/latest.md
           git config user.name "kafyab-bot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add reports/kafyab/latest.md
+          git add reports/kafyab
           git diff --cached --quiet || (git commit -m "Kafyab daily report" && git pull --rebase && git push)
-      - run: python -m kafyab.notify
-        env:
-          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
-          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
-          RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
